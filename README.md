@@ -1,6 +1,9 @@
-<!-- Cabeçalho Estilizado -->
-<div align="center">
-  <h1>👋 Olá! Eu sou o Samuel de Jesus</h1>
+
+
+# Samuel de Jesus de Oliveira
+[![NPM](https://img.shields.io/npm/l/react)](https://github.com/devsuperior/sds1-wmazoni/blob/master/LICENSE) 
+
+
   <p><b>Desenvolvedor Full-Stack | Foco em Back-end .NET & C#</b></p>
   <p><i>Graduando em Ciência da Computação no IFSC • Intérprete Voluntário de Libras 🤟</i></p>
 
@@ -10,7 +13,6 @@
       <img src="https://img.shields.io/badge/Portf%C3%B3lio_Online-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" />
     </a>
   </p>
-</div>
 
 ---
 
