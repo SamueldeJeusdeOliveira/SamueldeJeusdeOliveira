@@ -9,7 +9,7 @@
 
   <p>
     <img src="https://komarev.com/ghpvc/?username=SamueldeJeusdeOliveira&label=Visitas%20no%20Perfil&color=1F6FEB&style=for-the-badge" alt="Visitas" />
-    <a href="https://samueldejeusdeoliveira.github.io/Samuel-de-Jesus/" target="_blank">
+    <a href="https://samueldejeusdeoliveira.github.io/SamueldeJesusdeOliveira/" target="_blank">
       <img src="https://img.shields.io/badge/Portf%C3%B3lio_Online-1F6FEB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio" />
     </a>
   </p>
